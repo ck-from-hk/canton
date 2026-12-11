@@ -140,10 +140,10 @@
 
 | 檔案 | 模式 | 匯出變數 |
 |------|------|----------|
-| `jyut.js` | 標準粵拼 | `window.JYUT_TABLE`（或 `const JYUT_TABLE`） |
-| `canton.js` | 政府式香港拼音 | `window.CANTON_TABLE`（或 `const CANTON_TABLE`） |
+| `jyut.js` | 標準粵拼 | `window.EXTERNAL_CHINESE_TT`（載入時捕捉） |
+| `canton.js` | 政府式香港拼音 | `window.EXTERNAL_CHINESE_TT`（載入時捕捉） |
 
-支援字串、物件、陣列三種匯出形式；載入狀態於「測驗設定」頁顯示診斷訊息。
+內建 `jyut.js`／`canton.js`（碼表 v0.91；程式版本 v0.89）皆匯出 `window.EXTERNAL_CHINESE_TT`，程式於載入時逐個捕捉。自訂碼表亦可改用 `window.JYUT_TABLE`／`window.CANTON_TABLE`，支援字串、物件、陣列三種形式；載入狀態於「測驗設定」頁顯示診斷訊息。
 
 `jyut.js` 四種寫法任選其一：
 
@@ -202,10 +202,32 @@
 
 ---
 
+## 🗂️ 目錄結構
+
+- `index.html` — 主程式（快快快樂學粵拼）
+- `jyut.js`／`canton.js` — 標準粵拼／政府式香港拼音碼表
+- `multi-1.js`～`multi-4.js` — 測驗題庫
+- `合併輸入法工具及例子/` — 輸入法生成工具、`.cin` 碼表與 IME zip（來源與授權見下）
+- `temp/` — 測試用目錄（內容不納入版本控制）
+
+---
+
 ## 📄 授權
 
-- 程式碼：隨本專案授權發佈
+- 程式碼：[MIT License](LICENSE)
 - 碼表內容：源自 [fcitx5-table-extra](https://github.com/fcitx/fcitx5-table-extra/tree/master/tables)，請依該專案之授權（LGPL-2.1+）使用
+
+### `合併輸入法工具及例子/` 檔案來源與授權
+
+| 檔案 | 來源 | 授權 |
+|------|------|------|
+| `HK_Cantonese.cin` | 待專案擁有人確認 | 待專案擁有人確認 |
+| `HK_JD_Jyut_Big.cin` | 待專案擁有人確認 | 待專案擁有人確認 |
+| `JyutPing_Big.cin` | 待專案擁有人確認 | 待專案擁有人確認 |
+| `HK_Cantonese-Windows-IME.zip` | 待專案擁有人確認 | 待專案擁有人確認 |
+
+> [!WARNING]
+> `HK_Cantonese-Windows-IME.zip` 解壓後涉及以管理員（admin）權限安裝。安裝前請先核對來源與內容，只在信任的電腦上執行；一般使用建議改用 `.cin` 以 DIME／RIME 掛載。
 - 本程式為入門chatbots交互打磨寫成的教學之作，與任何商業打字教學軟體無關，沒有任何逆向工程
 
 ---
