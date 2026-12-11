@@ -215,16 +215,18 @@
 ## 📄 授權
 
 - 程式碼：[MIT License](LICENSE)
-- 碼表內容：源自 [fcitx5-table-extra](https://github.com/fcitx/fcitx5-table-extra/tree/master/tables)，請依該專案之授權（LGPL-2.1+）使用
+- 碼表內容：源自 [fcitx-table-extra](https://github.com/fcitx/fcitx-table-extra/tree/master/tables)／[fcitx5-table-extra](https://github.com/fcitx/fcitx5-table-extra/tree/master/tables) 的碼表資料；上游 README 明示「All the data file is now in public domain」（資料檔屬 public domain，上游程式碼則為 GPL，本 repo 未包含其程式碼）
 
 ### `合併輸入法工具及例子/` 檔案來源與授權
 
-| 檔案 | 來源 | 授權 |
+以下檔案的碼表資料源自 [fcitx/fcitx-table-extra 的 `tables/`](https://github.com/fcitx/fcitx-table-extra/tree/master/tables)（`cantonhk.txt`、`cantonese.txt`、`jyutping.txt` 等），再由專案擁有人以自己 GitHub 上的生成器（本目錄的 `IME_AllInOne_Studio.html`／`快快快樂學輸入法generator.html`）整合、排序及輸出。檔案本身無作者或授權標示。
+
+| 檔案 | 內容 | 來源與授權 |
 |------|------|------|
-| `HK_Cantonese.cin` | 待專案擁有人確認 | 待專案擁有人確認 |
-| `HK_JD_Jyut_Big.cin` | 待專案擁有人確認 | 待專案擁有人確認 |
-| `JyutPing_Big.cin` | 待專案擁有人確認 | 待專案擁有人確認 |
-| `HK_Cantonese-Windows-IME.zip` | 待專案擁有人確認 | 待專案擁有人確認 |
+| `HK_Cantonese.cin` | 「香港及廣東拼音」碼表，25,552 行 | 上游 public domain 資料，經擁有人生成器整合輸出 |
+| `HK_JD_Jyut_Big.cin` | 「港拼兼容粵拼」碼表，65,722 行 | 上游 public domain 資料，經擁有人生成器整合輸出 |
+| `JyutPing_Big.cin` | 「粵拼_大」碼表，61,423 行 | 上游 public domain 資料，經擁有人生成器整合輸出 |
+| `HK_Cantonese-Windows-IME.zip` | Windows IME 安裝包：`install_ime.bat`／`uninstall_ime.bat`、x64 `HK_and_IEd_Cantonese.dll`（447 KB 二進制）及 UTF-16 碼表（約 51,698 行）；以 admin 權限把 DLL 複製到 Program Files 並以 `regsvr32` 註冊「港式及教院式拼音」（zh-HK） | 碼表資料同上（public domain，經生成器整合）；DLL 為生成器產出的二進制檔，zip 內無源碼及授權標示 |
 
 > [!WARNING]
 > `HK_Cantonese-Windows-IME.zip` 解壓後涉及以管理員（admin）權限安裝。安裝前請先核對來源與內容，只在信任的電腦上執行；一般使用建議改用 `.cin` 以 DIME／RIME 掛載。
