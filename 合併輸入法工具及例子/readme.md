@@ -4,6 +4,8 @@
 
 以上HK_Cantonese-Windows-IME.zip是按SampleIME方向生成的效果，解壓後可右鍵用admin權限安裝使用(space轉頁，屬生成器可設定功能，但末頁按space不能回到首頁)，惟沒有相關字詞功能。**主要為探討SampleIME設定極限，一般使用建議輸出.cin用DIME/RIME掛載較易自行控制。**
 
+來源與授權:本目錄.cin碼表及zip內碼表的資料源自[fcitx/fcitx-table-extra的tables/](https://github.com/fcitx/fcitx-table-extra/tree/master/tables)，再以本目錄生成器整合輸出；上游README明示資料檔屬public domain（「All the data file is now in public domain」，上游程式碼為GPL，本repo未包含其程式碼）。zip內DLL為生成器產出的二進制檔，zip內無源碼及授權標示；安裝涉及admin權限，請只在信任的電腦上執行。
+
 ———
 
 # IME 碼表與雲端編譯生成器　IME_AllInOne_Studio.html
